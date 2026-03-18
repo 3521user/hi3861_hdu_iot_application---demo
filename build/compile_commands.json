@@ -1,0 +1,8 @@
+[
+{
+  "directory": "D:/hi3861_hdu_iot_application/build",
+  "command": "D:\\mingw64\\bin\\g++.exe  @CMakeFiles/nativeapi_locale.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\nativeapi_locale.dir\\src\\locale_module.cpp.obj -c D:\\hi3861_hdu_iot_application\\src\\base\\global\\i18n_lite\\interfaces\\kits\\js\\builtin\\src\\locale_module.cpp",
+  "file": "D:/hi3861_hdu_iot_application/src/base/global/i18n_lite/interfaces/kits/js/builtin/src/locale_module.cpp",
+  "output": "CMakeFiles/nativeapi_locale.dir/src/locale_module.cpp.obj"
+}
+]

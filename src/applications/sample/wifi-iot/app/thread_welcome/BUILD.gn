@@ -1,0 +1,10 @@
+static_library("thread_welcome_demo") {
+    sources = [
+        "thread.c",
+    ]
+
+    include_dirs = [
+        "//utils/native/lite/include",
+        "//kernel/liteos_m/kal/cmsis",
+    ]
+}

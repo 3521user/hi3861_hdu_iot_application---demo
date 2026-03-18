@@ -1,0 +1,26 @@
+static_library("car") {
+    sources = [
+        "car.c",
+        "//base/iot_hardware/bsp/src/hal_bsp_wifi.c",
+        "//base/iot_hardware/bsp/src/hal_bsp_ultrasonic.c",
+        "//base/iot_hardware/bsp/src/json.c",
+        "//base/iot_hardware/bsp/src/sound.c", 
+        "D:\hi3861_hdu_iot_application\src\base\iot_hardware\bsp\src\hal_bsp_aw2013.c",
+        "D:\hi3861_hdu_iot_application\src\base\iot_hardware\bsp\src\hal_bsp_ssd1306.c",
+        "D:\hi3861_hdu_iot_application\src\base\iot_hardware\bsp\src\hal_bsp_pcf8574.c",
+        "D:\hi3861_hdu_iot_application\src\base\iot_hardware\bsp\src\hal_bsp_sht20.c",
+    ]
+
+    include_dirs = [
+        "//utils/native/lite/include",
+        "//kernel/liteos_m/kal/cmsis",
+        "//device/hisilicon/hispark_pegasus/hi3861_adapter/kal/cmsis",
+        "//base/iot_hardware/bsp/include",
+        "//foundation/communication/wifi/interfaces/innerkits/native_c",
+        "//device/hisilicon/hispark_pegasus/sdk_liteos/include",
+        "//device/hisilicon/hispark_pegasus/sdk_liteos/third_party/lwip_sack/include/lwip",
+        "//base/iot_hardware/peripheral/interfaces/kits",
+         "//third_party/cJSON",
+        "//device/hisilicon/hispark_pegasus/sdk_liteos/platform/os/Huawei_LiteOS/components/lib/libc/musl/include",
+    ]
+}

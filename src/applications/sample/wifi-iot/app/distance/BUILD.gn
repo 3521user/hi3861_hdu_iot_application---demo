@@ -1,0 +1,18 @@
+static_library("distance"){ #定义一个名为 kernel_task_ex的静态库文件
+    sources = [
+        "distance.c",  #指定静态库中包含的源文件
+         "//base/iot_hardware/bsp/src/hal_bsp_ultrasonic.c",
+        "//base/iot_hardware/bsp/src/json.c",
+        "//base/iot_hardware/bsp/src/sound.c", 
+        "//base/iot_hardware/bsp/src/hal_bsp_pcf8574.c"
+        
+    ]
+
+    include_dirs = [    #指定静态库中包含的头文件
+        "//utils/native/lite/include",
+        "//kernel/liteos_m/kal/cmsis",
+         "//base/iot_hardware/bsp/include",
+        "//base/iot_hardware/peripheral/interfaces/kits",
+         "//third_party/cJSON",
+    ]
+}

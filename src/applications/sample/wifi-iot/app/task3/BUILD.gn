@@ -1,0 +1,16 @@
+static_library("task3"){ #定义一个名为 kernel_task_ex的静态库文件
+    sources = [
+        "task3.c",  #指定静态库中包含的源文件
+        "D:\hi3861_hdu_iot_application\src\base\iot_hardware\bsp\src\hal_bsp_ssd1306.c",
+        "D:\hi3861_hdu_iot_application\src\base\iot_hardware\bsp\src\hal_bsp_sht20.c",
+        "D:\hi3861_hdu_iot_application\src\base\iot_hardware\bsp\src\hal_bsp_aw2013.c",
+        "D:\hi3861_hdu_iot_application\src\base\iot_hardware\bsp\src\hal_bsp_pcf8574.c"
+    ]
+
+    include_dirs = [    #指定静态库中包含的头文件
+    "D:\hi3861_hdu_iot_application\src\utils\native\lite\include",
+    "D:\hi3861_hdu_iot_application\src\device\hisilicon\hispark_pegasus\sdk_liteos\platform\os\Huawei_LiteOS\components\lib\libc\musl\include",
+    "D:\hi3861_hdu_iot_application\src\device\hisilicon\hispark_pegasus\hi3861_adapter\kal\cmsis",
+    "D:\hi3861_hdu_iot_application\src\base\iot_hardware\bsp\include",
+    ]
+}

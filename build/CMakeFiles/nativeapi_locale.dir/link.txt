@@ -1,0 +1,2 @@
+D:\mingw64\bin\ar.exe qc libnativeapi_locale.a CMakeFiles/nativeapi_locale.dir/src/locale_module.cpp.obj
+D:\mingw64\bin\ranlib.exe libnativeapi_locale.a

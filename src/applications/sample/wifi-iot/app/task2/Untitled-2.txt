@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+ 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>学信网</title>
+    <!-- 以下是引入外部文件 -->
+    <link rel="stylesheet" href="./CSS/.css" type="text/css">
+</head>
+ 
+<body>
+    <div class="shou"></div>
+    <div class="header wrapper">
+        <p>为落实肺炎疫情防控工作要求，2月3日-21日停止办理现场咨询和电话咨询，请至学信网微信公众号(chsi_chesicc)在线咨询或
+            <a href="#">发邮件</a>。
+        </p>
+        <div class="nav">
+            <ul>
+                <li><a href="#" class="noe">首页</a></li>
+                <li><a href="#" class="title">网址导航</a></li>
+                <li><a href="#" class="title">教育网</a></li>
+                <li><a href="#" class="title">English</a></li>
+            </ul>
+ 
+        </div>
+    </div>
+    <div class="banner wrapper">
+        <div class="box">
+            <a href="#"><img src="./images/02.png" s alt="pc1" width="90px" height="65px" class="pc1"></a>
+            <ul>
+                <li>
+                    <h2>中国高等教育学生信息网（学信网）</h2>
+                    <p>教育部学历查询网站、教育部高校招生阳光工程指定网站、全国硕士研究生招生报名和调剂指定网站</p>
+                </li>
+            </ul>
+        </div>
+        <div class="goods">
+            <ul>
+                <li>
+                    <a href="#">首页</a>
+                    <a href="#">学籍查询</a>
+                    <a href="#">学历查询</a>
+                    <a href="#">在线验证</a>
+                    <a href="#">出国教育背景服务</a>
+                    <a href="#">图像校对</a>
+                    <a href="#">学信档案</a>
+                    <a href="#">高考考研</a>
+                    <a href="#">政法招生</a>
+                    <a href="#">港澳台招生</a>
+                    <a href="#">四六级查分</a>
+                    <a href="#">征兵</a>
+                    <a href="#">就业</a>
+                    <a href="#">学职平台</a>
+                    <a href="#">日本频道</a>
+                </li>
+            </ul>
+ 
+        </div>
+        <div class="left">
+            <div class="nav">
+                <div class="tou">
+                    <a href="#"> <img src="./images/04.png" alt=""></a>
+                </div>
+                <div class="shen1">
+                    <div class="shen">
+                        <ul>
+                            <li>
+                                <a href="#">
+                                    <h3>要闻</h3>
+                                </a>
+                                <a href="#">
+                                    <p>专题汇总</p>
+                                </a>
+                                <a href="#">
+                                    <p>|</p>
+                                </a>
+                                <a href="#">
+                                    <p>更多新闻</p>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="shen2">
+                        <ul>
+                            <li>
+                                <a href="#">
+                                    <h2>2020年考研分数查询及复试分数线汇总</h2>
+                                </a>
+                                <a href="#">
+                                    <p>教育部：合理调整研究生考试招生近期工作安排</p>
+                                </a>
+                                <a href="#" class="hou">
+                                    <p>考研复试、高考是否会推迟？教育部官方回应</p>
+                                </a>
+                                <a href="#">
+                                    <h6>..............................................................................................................................................</h6>
+                                    <br></a>
+                                <a href="#">
+                                    <h3>应对新冠肺炎疫情 调整招考政策 教育系统在行动</h3>
+                                </a>
+                                <a href="#">
+                                    <p>公告：取消高等教育学历认证收费及调整认证受理范围</p>
+                                </a>
+                                <a href="#">
+                                    <p> 学信网招聘 | 新媒体矩阵 | <span class="te">特别提醒 |</span>【新闻】 </p>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="shen3">
+                    <div class="shen4">
+                        <ul>
+                            <li>
+                                <a href="#">
+                                    <h2>快速入口</h2>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="shen5">
+                        <ul>
+                            <li>
+                                <a href="#">
+                                    <p>学籍学历信息管理平台</p>
+                                </a>
+                                <a href="#">
+                                    <p>来华留学生学籍学历管理平台</p>
+                                </a>
+                                <a href="#">
+                                    <p>阳光高考信息平台</p>
+                                </a>
+                                <a href="#">
+                                    <p>中国研究生招生信息网</p>
+                                </a>
+                                <a href="#">
+                                    <p>全国征兵网</p>
+                                </a>
+                                <a href="#">
+                                    <p>电子成绩单验证</p>
+                                </a>
+                                <a href="#">
+                                    <p>教育部大学生就业网</p>
+                                </a>
+                                <a href="#">
+                                    <p>学信就业</p>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="clearfix">
+                <div class="zhong">
+                    <div class="di0">
+                        <ul>
+                            <li>
+                                <a href="#">
+                                    <h2>学籍学历信息查询与认证服务</h2>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="di1">
+                        <ul>
+                            <li>
+                                <a href="#">
+                                    <img src="./images/t1.png" width="47px" height="47px" alt="">
+                                    <h4>学籍学历查询</h4>
+                                    <p>教育部学历查询网站，可查询国家承认的高等教育学籍学历信息。</p>
+                                </a>
+                                <a href="#" class="di1-1">
+                                    <h4>学籍查询</h4>
+                                    <h4>学历查询</h4>
+                                    <p>新生学籍</p>
+                                    <p>本人查询</p>
+                                    <p>在校学籍</p>
+                                    <p> 零散查询</p>
+                                    <p>图像校对</p>
+                                    <p>会员查询</p>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <img src="./images/t2.png" width="47px" height="47px">
+                                    <h4> 学籍学历认证</h4>
+                                    <p>申请高等教育学籍/学历电子认证、学历 书面认证。</p>
+                                </a>
+                                <a href="#" class="di1-2">
+                                    <p>教育部学历证书电子注册备案表</p>
+                                    <p>教育部学籍在线验证报告</p>
+                                    <p class="a1">报告介绍 | 特点 | 如何申请</p>
+                                    <p>中国高等教育学历认证报告</p>
+                                    <p class="a1">代理机构 | 如何申请</p>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <img src="./images/t3.png" width="47px" height="47px">
+                                    <span>出国教育背景信息服务</span>
+                                    <p>针对境外高校招生和学生申请出国留学而 提供的国内教育背景调查信息服务。 </p>
+                                </a>
+                                <a href="#" class="di1-2">
+                                    <p>中等教育学历高等学校学生成绩</p>
+                                    <p> 普通高等学校招生全国统一考试成绩</p>
+                                    <p>中等学校学生成绩</p>
+                                    <p>普通高中学业水平考试（会考）成绩</p>
+                                    <p class="a1">如何申请</p>
+                                </a>
+                            </li>
+ 
+                        </ul>
+                    </div>
+                </div>
+                <div class="wei">
+                    <div class="di3">
+                        <ul>
+                            <li>
+                                <a href="#">
+                                    <h2>快速入口</h2>
+ 
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="di4">
+                        <ul>
+                            <li>
+                                <a href="#">
+                                    <p>免费查询本人学籍学历信息</p>
+                                    <p>申请在线验证报告</p>
+                                    <p>应届毕业生可校对本人学历照片</p>
+                                </a>
+                            </li>
+                        </ul>
+                        <button type="submit" class="di4-1">登录</button><br> <button type="submit" class="di4-1">注册</button>
+                    </div>
+                    <div class="di5">
+                        <ul>
+                            <li>
+                                <a href="#">
+                                    <h2>在线验证报告</h2>
+                                </a>
+                            </li>
+                        </ul>
+                        <div class="di5-0"><input type="text" placeholder="请输入在线验证码" class="di5-1"><span>查询</span></div>
+                        <br> <br> <br> <button type="submit" class="di4-1">如何申请</button> <button type="submit" class="di4-1">报告特点</button>
+                    </div>
+                </div>
+            </div>
+            <div class="clearfix1">
+                <div class="zhong">
+                    <div class="di0">
+                        <ul>
+                            <li>
+                                <a href="#">
+                                    <h2>高校招生信息服务</h2>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="di6">
+                        <ul>
+                            <li>
+                                <a href="#" class="di6-0">
+                                    <h4>阳光高考</h4>
+                                    <br>
+                                    <br>
+                                    <p>教育部高校招生阳光工程指定平台</p>
+                                </a>
+                                <a href="#" class="di6-1">
+                                    <h4>满意度</h4>
+                                    <p>高校满意度</p>
+                                    <p>专业满意度</p>
+                                    <h4>公示</h4>
+                                    <p>招生章程</p>
+                                    <p>名单公示</p>
+                                </a>
+                                <a href="#" class="di6-2">
+                                    <h4>高校</h4>
+                                    <p>院校库</p>
+                                    <p> 在线咨询</p>
+                                    <h4>专业</h4>
+                                    <p>专业推荐</p>
+                                    <p>专业知识库</p>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="di6-0">
+                                    <h4> 研招网</h4>
+                                    <br><br>
+                                    <p>全国硕士研究生报名和调剂指定网站</p>
+                                </a>
+                                <a href="#" class="di6-1">
+                                    <h4>专业目录</h4>
+                                    <p>硕士</p>
+                                    <p>博士</p>
+                                    <h4>高校/专业</h4>
+                                    <p>院校库</p>
+                                    <p>在线咨询</p>
+                                </a>
+                                <a href="#" class="di6-2">
+                                    <h4>报名/调剂</h4>
+                                    <p>统考网报</p>
+                                    <p> 网报公告</p>
+                                    <h4>网上调剂</h4>
+                                    <p>推免服务</p>
+                                    <p>专业知识库</p>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="di6-0">
+                                    <h4>政法招生</h4>
+                                    <br>
+                                    <br>
+                                    <p>政法干警招录培养体制改革试点招生网 </p>
+                                </a>
+                                <a href="#" class="di6-3">
+                                    <p>招生院校 | 专业目录</p>
+                                    <h4>港澳台招生</h4>
+                                    <p> 内地高校面向港澳台招生信息网</p>
+                                    <span>本科生招 | 生生招生</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="wei">
+                    <div class="di3">
+                        <ul>
+                            <li>
+                                <a href="#">
+                                    <h2>官方微博</h2>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="di6-4">
+                        <div class="di6-41">
+                            <a href="#"><img src="./files/gkweibo.png" alt=""></a>
+                            <ul>
+                                <li>
+                                    <span>阳光高考信息 <br> 平台</span>
+                                    <p>官方微博</p>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="di6-42">
+                            <a href="#"><img src="./files/yzweibo.png" alt=""> </a>
+                            <ul>
+                                <li>
+                                    <span>中国研究生招生信息网</span>
+                                    <p>官方微博</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+ 
+                </div>
+            </div>
+            <div class="clearfix2">
+                <div class="zhong">
+                    <div class="di0">
+                        <ul>
+                            <li>
+                                <a href="#">
+                                    <h2>其他信息服务</h2>
+                                </a>
+                            </li>
+                        </ul>
+ 
+                    </div>
+                    <div class="di6">
+                        <ul>
+                            <li>
+                                <a href="#" class="di6-0">
+                                    <h4>全国征兵网</h4>
+                                    <br>
+                                    <br>
+                                    <p>全国征兵报名唯一官方网站</p>
+                                </a>
+                                <a href="#" class="di6-1">
+                                    <h4>兵役登记</h4>
+                                    <p>男兵</p>
+                                    <h4>应征报名</h4>
+                                    <p>男兵</p>
+                                    <p>女兵</p>
+                                    <p>直招士官</p>
+                                </a>
+                                <a href="#" class="di6-2">
+                                    <p>政策法规</p>
+                                    <p> 工作动态</p>
+                                    <p>国防知识</p>
+                                    <p>在线咨询</p>
+                                    <p>廉洁举报</p>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="di6-0">
+                                    <h4>学职平台</h4>
+                                    <br><br>
+                                    <p>链接学生、高校和企业的纽带</p>
+                                </a>
+                                <a href="#" class="di6-3">
+                                    <span> 名单查询 | 证书查询</span>
+                                    <br>
+                                    <p>专业百科 | 职业微视频</p>
+                                    <h4>新职业</h4>
+                                    <p> 教育部大学生就业网</p>
+                                    <span> 名企热招 | 应聘指导</span>
+                                    <p>推荐职位 | 招聘会</p>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="di6-0">
+                                    <h4>导师名单证书查询</h4>
+                                    <br>
+                                    <br>
+                                    <p>全国万名优秀创新创业导师人才库 </p>
+                                </a>
+                                <a href="#" class="di6-3">
+ 
+                                    <span></span>
+                                    <p>名单查询 | 证书查询</p>
+                                    <h4>四六级成绩查询</h4>
+                                    <p> 英语四六级考试官方成绩查询网站</p>
+                                    <span><img src="./files/picixy.jpg" alt=""></span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+ 
+ 
+                </div>
+                <div class="wei">
+                    <div class="di3">
+                        <ul>
+                            <li>
+                                <a href="#">
+                                    <h2>官方微博</h2>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <a href="#" class="di3-0"><img src="./files/wxgzh.png" alt=""></a>
+                </div>
+ 
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        <div class="foot1">
+            <h2>关于我们</h2>
+            <div class="foot1-1">
+                <ul>
+                    <li>
+                        <a href="https://chesicc.chsi.com.cn/" target="_blank">
+                            <p>主办单位：全国高等学校学生信息咨询与就业指导中心</p>
+                            <p>客服热线：010-82199588</p>
+                            <p>客服邮箱：kefu#chsi.com.cn(将#替换为@) </p>
+                            <p>Copyright © 2003-2020 学信网All Rights Reserved</p>
+                            <p>京ICP备19004913号 </p>
+                            <p>京公网安备110402430099号</p>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="foot1-2">
+                <ul>
+                    <li>
+                        <a href="">
+                            <p>中心简介</p>
+                        </a>
+                        <a href="">
+                            <p>网站简介</p>
+                        </a>
+                        <a href="">
+                            <p> 版权声明</p>
+                        </a>
+                        <a href="">
+                            <p> 网站广告</p>
+                        </a>
+                        <a href="">
+                            <p>联系我们</p>
+                        </a>
+                    </li>
+ 
+                </ul>
+            </div>
+            <div class="foot1-3">
+                <ul>
+                    <li>
+                        <a href="">
+                            <p>招聘信息</p>
+                        </a>
+                        <a href="">
+                            <p>帮助中心</p>
+                        </a>
+                        <a href="">
+                            <p>网站导航</p>
+                        </a>
+                        <a href="">
+                            <p>学信十周年</p>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+ 
+        </div>
+        <div class="foot2">
+            <h2>友情链接</h2>
+            <div class="foot2-1">
+                <ul>
+                    <li>
+                        <a href="http://www.moe.gov.cn/" target="_blank">
+                            <p>中华人民共和国教育部</p>
+                        </a>
+                        <a href="http://edu.people.com.cn/" target="_blank">
+                            <p>教育部高校学生司</p>
+                        </a>
+                        <a href="">
+                            <p>中国教育发展基金会</p>
+                        </a>
+                        <a href="http://www.cedf.org.cn/" target="_blank">
+                            <p>中国教师发展基金会</p>
+                        </a>
+                        <a href="http://www.xszz.cee.edu.cn/" target="_blank">
+                            <p>全国学生资助管理中心</p>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="foot2-2">
+                <ul>
+                    <li>
+                        <a href="">
+                            <p>人民网教育</p>
+                        </a>
+                        <a href="">
+                            <p> 北京大学</p>
+                        </a>
+                        <a href="">
+                            <p> 中国人民大学</p>
+                        </a>
+                        <a href="">
+                            <p> 清华大学</p>
+                        </a>
+                        <a href="">
+                            <p>北京科技大学</p>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="foot2-3">
+                <ul>
+                    <li>
+                        <a href="http://admission.bit.edu.cn/" target="_blank">
+                            <p>北京理工大学</p>
+                        </a>
+                        <a href="">
+                            <p>北京化工大学 </p>
+                        </a>
+                        <a href="http://www.buaa.edu.cn/" target="_blank">
+                            <p>北京航空航天大学</p>
+                        </a>
+                        <a href="">
+                            <p>东北大学</p>
+                        </a>
+                        <a href="">
+                            <p>西北工业大学</p>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="foot2-4">
+                <ul>
+                    <li>
+                        <a href="">
+                            <p>安全家-安全知识社区</p>
+                        </a>
+                        <a href="http://www.gaes.gov.mo/chinaenroll/gb/home.html" target="_blank">
+                            <p> 澳门高校招收内地学生 </p>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+ 
+ 
+ 
+    </div>
+</body>
+ 
+</html>
